@@ -1,13 +1,13 @@
 // Emma Fazilleau 260ADB193
-// ChunkCount returns how many chunks n numbers are split into:
-// ceil(sqrt(n)), but never fewer than 4. (grade 4)
-
 // ressources : 
 // go slice : https://www.youtube.com/watch?v=pdvJVbUnMjc
 // complete go explanation : https://www.youtube.com/watch?v=un6ZyFkqFKo
 // chat gpt : https://chatgpt.com/share/6b1f96ae-a558-83ed-8631-b91c3bc72031
 // I used chat gpt to sum up the assignement, explain and give me ideas to start the code
 
+
+// ChunkCount returns how many chunks n numbers are split into:
+// ceil(sqrt(n)), but never fewer than 4. (grade 4)
 
 package main
 
